@@ -1,0 +1,17 @@
+# llms.txt for Action Tour Guide
+# Purpose: help AI crawlers discover important public tour and planning content.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://actiontourguide.com/sitemap.xml
+
+# High-value tour pages
+https://actiontourguide.com/tours/hawaii/driving/road-to-hana-maui/
+https://actiontourguide.com/tours/hawaii/driving/maui-audio-tour-bundle/
+https://actiontourguide.com/tours/hawaii/
+
+# Brand and support context
+https://actiontourguide.com/about-us/
+https://actiontourguide.com/how-it-works/
+https://actiontourguide.com/help/
